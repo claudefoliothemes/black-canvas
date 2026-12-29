@@ -1,0 +1,17 @@
+{
+  "name": "black-canvas",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial fan theme for the Claude Code desktop app: true black, charcoal cards, and a blue accent, in the colors of the T3 Code app's dark mode, with matching terminal colors."
+  },
+  "plugins": [
+    {
+      "name": "black-canvas",
+      "source": "./",
+      "description": "An unofficial fan theme: true black, charcoal cards, and a blue accent, in the colors of the T3 Code app's dark mode, with matching terminal colors."
+    }
+  ]
+}

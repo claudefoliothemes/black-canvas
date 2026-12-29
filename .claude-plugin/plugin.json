@@ -1,0 +1,22 @@
+{
+  "name": "black-canvas",
+  "version": "0.1.0",
+  "description": "An unofficial fan theme for people who like the dark mode of the T3 Code app: a true black canvas, charcoal cards, near-white text, and its blue accent, with green, amber, and red for the role colors. Comes with the same colors for the terminal: after installing, run /theme there and pick it. Nothing moves, so it costs nothing to run. The colors are read from the open-source t3code repository (MIT license). Not affiliated with, endorsed by, or maintained by T3 Tools, Inc.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/black-canvas",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "fan-theme",
+    "black",
+    "oled",
+    "blue",
+    "still",
+    "terminal"
+  ],
+  "repository": "https://github.com/claudefoliothemes/black-canvas"
+}
